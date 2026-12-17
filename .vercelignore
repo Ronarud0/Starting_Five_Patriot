@@ -1,0 +1,9 @@
+/vendor
+/node_modules
+/.git
+/.vs
+/_skripsi
+/database/*.sqlite*
+.env
+storage/*.key
+storage/logs/*.log
